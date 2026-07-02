@@ -1,0 +1,13 @@
+@baseUrl = https://localhost:7183
+
+### [V1] Get all Cars
+GET {{baseUrl}}/api/v1/car
+
+### [V1] Get Car by Id
+GET {{baseUrl}}/api/v1/car/1
+
+### [V2] Get all Cars
+GET {{baseUrl}}/api/v2/car
+
+### [V2] Get Car by Id
+GET {{baseUrl}}/api/v2/car/1
